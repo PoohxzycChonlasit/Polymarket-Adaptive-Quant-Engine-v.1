@@ -1,5 +1,7 @@
 # Polymarket Adaptive Quant Engine
 
+**Current checkpoint:** Research, replay and observability only. No market edge, profitability or live execution is established by the examples in this repository.
+
 Polymarket Adaptive Quant Engine is an Adaptive Polymarket Quant Research Platform for BTC/ETH 5-minute prediction-market research.
 
 The repository is currently:
